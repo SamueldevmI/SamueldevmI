@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou o Samuel 👋
 
-<!--
-**SamueldevmI/SamueldevmI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas**, em Campo Grande (MS), construindo minha base em desenvolvimento web e Python — em busca da minha primeira oportunidade na área de TI.
 
-Here are some ideas to get you started:
+- 🔭 Atualmente aprendendo mais sobre **backend** e **arquitetura de dados**
+- 🌱 Praticando projetos reais em vez de só tutoriais
+- 💬 Fale comigo sobre Python, HTML/CSS/JS ou projetos de portfólio
+- 📫 Contato: [LinkedIn](https://www.linkedin.com/in/samuel-rondon-94b570306/) · [Portfólio](https://SamueldevmI.github.io)
+- ⚡ Aberto a propostas de projetos e vagas de suporte/dev júnior
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| **[Portfólio pessoal](https://SamueldevmI.github.io)** | Site com apresentação, projetos e contato |
+| **Controle de gastos** | App para registrar transações, filtrar e acompanhar despesas por categoria |
+| **FlowBoard** | Quadro Kanban com criação de tarefas, prioridade e drag-and-drop |
+| **TaskFlow** | Organizador de tarefas para priorizar o dia e acompanhar entregas |
+| **FocusFlow** | Timer Pomodoro para sessões de foco e pausas |
+
+## 📊 Atividade
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=SamueldevmI&show_icons=true&theme=default)
