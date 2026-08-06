@@ -5,7 +5,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas**, em Campo Grande (MS), c
 - 🔭 Atualmente aprendendo mais sobre **backend** e **arquitetura de dados**
 - 🌱 Praticando projetos reais em vez de só tutoriais
 - 💬 Fale comigo sobre Python, HTML/CSS/JS ou projetos de portfólio
-- 📫 Contato: [LinkedIn](https://www.linkedin.com/in/samuel-rondon-94b570306/) · [Portfólio](https://SamueldevmI.github.io)
+- 📫 Contato: [LinkedIn](https://www.linkedin.com/in/samuel-rondon-94b570306/) · [Portfólio](https://samueldevmi.github.io/portfolio/)
 - ⚡ Aberto a propostas de projetos e vagas de suporte/dev júnior
 
 ## 🛠️ Tecnologias
@@ -21,11 +21,11 @@ Estudante de **Análise e Desenvolvimento de Sistemas**, em Campo Grande (MS), c
 
 | Projeto | Descrição |
 |---|---|
-| **[Portfólio pessoal](https://SamueldevmI.github.io)** | Site com apresentação, projetos e contato |
-| **Controle de gastos** | App para registrar transações, filtrar e acompanhar despesas por categoria |
-| **FlowBoard** | Quadro Kanban com criação de tarefas, prioridade e drag-and-drop |
-| **TaskFlow** | Organizador de tarefas para priorizar o dia e acompanhar entregas |
-| **FocusFlow** | Timer Pomodoro para sessões de foco e pausas |
+| **[Portfólio pessoal](https://samueldevmi.github.io/portfolio/)** | Site com apresentação, projetos e contato |
+| **[Controle de gastos](https://samueldevmi.github.io/portfolio/controle-gastos/)** | App para registrar transações, filtrar e acompanhar despesas por categoria |
+| **[FlowBoard](https://samueldevmi.github.io/portfolio/flowboard/)** | Quadro Kanban com criação de tarefas, prioridade e drag-and-drop |
+| **[TaskFlow](https://samueldevmi.github.io/portfolio/taskflow/)** | Organizador de tarefas para priorizar o dia e acompanhar entregas |
+| **[FocusFlow](https://samueldevmi.github.io/portfolio/focusflow/)** | Timer Pomodoro para sessões de foco e pausas |
 
 ## 📊 Atividade
 
